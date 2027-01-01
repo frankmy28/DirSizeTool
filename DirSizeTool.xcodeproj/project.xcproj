@@ -12,8 +12,8 @@
   },
   "files": [
     { "kind": "folder", "path": "DirSizeTool", "target-membership": [ "DirSizeTool" ] },
-    { "path": "README.md", "target-membership": [ "DirSizeTool/resources" ] },
-    { "path": "CLAUDE.md", "target-membership": [ "DirSizeTool/resources" ] },
+    { "path": "README.md" },
+    { "path": "CLAUDE.md" },
     {
       "kind": "group",
       "name": "Products",
@@ -57,7 +57,7 @@
         "LD_RUNPATH_SEARCH_PATHS": "@executable_path/Frameworks",
         "LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]": "@executable_path/../Frameworks",
         "MARKETING_VERSION": "1.0",
-        "PRODUCT_BUNDLE_IDENTIFIER": "com.frankmathypersonalteam.dirsizetool",
+        "PRODUCT_BUNDLE_IDENTIFIER": "com.frankmathy.dirsizetool",
         "PRODUCT_NAME": "Directory Size Tool",
         "REGISTER_APP_GROUPS": "YES",
         "SDKROOT": "auto",
