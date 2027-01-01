@@ -12,6 +12,8 @@
   },
   "files": [
     { "kind": "folder", "path": "DirSizeTool", "target-membership": [ "DirSizeTool" ] },
+    { "path": "README.md", "target-membership": [ "DirSizeTool/resources" ] },
+    { "path": "CLAUDE.md", "target-membership": [ "DirSizeTool/resources" ] },
     {
       "kind": "group",
       "name": "Products",
@@ -35,8 +37,9 @@
         "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
-        "DEVELOPMENT_TEAM": "Y2NF3B2C3V",
+        "DEVELOPMENT_TEAM": "9932454228",
         "ENABLE_APP_SANDBOX": "YES",
+        "ENABLE_HARDENED_RUNTIME": "YES",
         "ENABLE_PREVIEWS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readwrite",
         "GENERATE_INFOPLIST_FILE": "YES",
